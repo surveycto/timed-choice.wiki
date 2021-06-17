@@ -1,5 +1,3 @@
-# Using `autoset`
-
 *See the [parameters](https://github.com/surveycto/timed-choice#parameters) in the main readme for an overview. This is a deep explanation of why it is needed, but you don't need to understand why it is needed to use it.*
 
 In a SurveyCTO field plug-in, metadata is not saved until either a field value is set (i.e. the field with the field plug-in is answered), or until the form is saved-and-closed. If this field plug-in is only being used for the timer, meaning there are no choices to select, then an answer will not be set until time actually runs out, meaning metadata will also not be saved until time runs out. If you would like use the time remaining elsewhere in the form (such as if you wanted to display the amount of time remaining), a field value needs to be set. Otherwise, you will not be able to retrieve the time remaining until the form is saved-and-closed.
